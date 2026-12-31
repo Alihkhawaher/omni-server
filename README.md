@@ -20,9 +20,9 @@ The first release is coming soon. Until then, [its page on technlov.com](https:/
 - **Your files:** pictures, recordings, long texts and PDFs, also scanned ones and Arabic ones. In Chrome or Edge on the same PC, it can also read and change the files in a folder you choose, and you can undo the changes.
 - **Web search:** the model can search the web and read pages. It can also search the earlier part of the same chat, and split a task into smaller ones.
 - **Pictures:** makes and changes them
-- **Video:** makes short clips from words or from a picture, or a new clip that moves like one you attach. Each needs its own video model.
+- **Video:** makes short clips from words or from a picture, or a new clip that follows the movement of one you attach. Following a clip needs a video model of its own.
 - **Speech:** reads text aloud in English, Arabic and Gulf Arabic, and turns speech into text
-- **Translation** in 82 languages
+- **Translation** between 11 languages from the start: English, Arabic, Spanish, French, German, Portuguese, Russian, Chinese, Hindi, Japanese and Turkish. The languages of your Windows come with them, where the translator knows them.
 - **Other programs** can use it too, through interfaces in the style of OpenAI's and Anthropic's. We tried it with Claude Code and OpenCode.
 
 What works on your PC depends on its graphics card and memory.
@@ -31,7 +31,7 @@ What works on your PC depends on its graphics card and memory.
 
 - Windows 10, 64-bit. We haven't tested it on Windows 11 yet.
 - For more than small models: an NVIDIA graphics card, GTX 10 series, GTX 16 series or RTX, with its usual driver, version 551.61 or newer
-- An internet connection: beside the models, about 570 MB of parts download by themselves, or 820 MB with Arabic.
+- An internet connection: at its first start it downloads files for voice, video and translation by itself, under 1 GB.
 - Room on the drive for the models. They are not included: you choose them in the program, and it downloads them from their publishers.
 
 You don't have to install Python or CUDA.
@@ -43,11 +43,11 @@ We tried this on one PC, with its cards hidden from the program.
 
 ## Known limits
 
-- When the chat model fills your only card, a small picture is made on the processor, in about a minute. Bigger picture models and video need the chat model stopped first. Otherwise they stop with an error after 2 minutes.
+- When the chat model fills your only graphics card, videos and the larger picture models can't run beside it: they stop with an error after 2 minutes. A smaller chat model leaves room for them. A small picture model works all the same: it then uses the processor and takes longer.
 - We haven't tried these in real use yet: opening the page from a second device, and installing the page as an app.
 - The Wan video model keeps a very dark start picture dark.
 - The MiniMax-H3 video model is switched off in this version: we have not tried our code for it with the real model yet.
-- Windows warns that the installer comes from an unknown publisher.
+- Windows may warn about an unknown publisher when you open the installer. Click *More info*, then *Run anyway*.
 
 ## Report or suggest
 
