@@ -1,0 +1,63 @@
+name: Report a problem
+description: Something doesn't work, or not as you expected
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everybody can read this.** Please don't post chats, keys, passwords or private files. For a security problem, use [the private way](https://github.com/Alihkhawaher/omni-server/security/advisories/new).
+
+        يمكنك الكتابة بالعربية. الجميع يستطيع قراءة ما تكتبه هنا، فلا تنشر محادثات أو مفاتيح أو كلمات مرور أو ملفات خاصة.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+      description: If there was a message, write its words. ماذا حدث، وماذا كنت تتوقع؟
+    validations:
+      required: true
+  - type: textarea
+    id: version
+    attributes:
+      label: Version
+      description: "In Omni Server: Settings, then About. Write what stands beside Launcher and beside Server. If it doesn't open, write the name of the installer file."
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: Graphics card and driver
+      description: The installer shows both. Without an NVIDIA card, write "none".
+      placeholder: "RTX 4060, 8 GB, driver 581.80"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What do we have to do to see it too?
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: memory
+    attributes:
+      label: Memory (RAM)
+      placeholder: "32 GB"
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press the Windows key, type "winver" and press Enter.
+      placeholder: "Windows 11, 25H2"
+  - type: input
+    id: model
+    attributes:
+      label: Model, and how it runs
+      description: On the Home page, what stands beside "Model" and "How it runs".
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: "On the Activity page: Log, then Open full log. Its last 50 lines are usually enough. Read them first: they can name folders on your PC, and your Windows user name with them."
+      render: text

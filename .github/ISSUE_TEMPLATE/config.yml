@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem
+    url: https://github.com/Alihkhawaher/omni-server/security/advisories/new
+    about: Please tell us in private, not in an issue.
+  - name: A license for your business
+    url: https://technlov.com/contact
+    about: Write to Technlov.
+  - name: A problem with Arbor
+    url: https://github.com/Alihkhawaher/arbor-app/issues/new/choose
+    about: Our coding agent, for Windows and for VS Code, has places of its own.
