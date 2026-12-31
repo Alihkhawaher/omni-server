@@ -36,14 +36,14 @@ What works on your PC depends on its graphics card and memory.
 
 You don't have to install Python or CUDA.
 
-**Without such a card,** small chat models, translation, speech to text and reading aloud run on the processor. So does a small picture model, but slowly: about a minute for a picture.
+**Without such a card,** small chat models, translation, speech to text and reading aloud run on the processor.
 We tried this on one PC, with its cards hidden from the program.
 
 **With more than one card,** the main one is the card with the most memory. You can choose another.
 
 ## Known limits
 
-- When the chat model fills your only card, a small picture model runs on the processor instead. Bigger picture models and video need the chat model stopped first. Otherwise they stop with an error after 2 minutes.
+- When the chat model fills your only card, a small picture is made on the processor, in about a minute. Bigger picture models and video need the chat model stopped first. Otherwise they stop with an error after 2 minutes.
 - We haven't tried these in real use yet: opening the page from a second device, and installing the page as an app.
 - The Wan video model keeps a very dark start picture dark.
 - The MiniMax-H3 video model is switched off in this version: we have not tried our code for it with the real model yet.
