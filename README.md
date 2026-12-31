@@ -12,7 +12,8 @@ Omni Server runs AI models on your own Windows PC: chat, pictures, speech, video
 
 ## Download
 
-The first release is coming soon. Until then, [its page on technlov.com](https://technlov.com/applications/omni-server?lang=en) shows what it does.
+The first release is out: [download Omni Server from technlov.com](https://technlov.com/applications/omni-server?lang=en).
+[What's new](https://technlov.com/applications/omni-server/whats-new?lang=en) lists the changes of each version.
 
 ## What it does
 
