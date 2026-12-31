@@ -65,6 +65,8 @@ No GitHub account, or something that isn't for everybody? [Write to Technlov](ht
 
 Private: it is your own server. Your chats and files are never sent to us, and there are no analytics. Web search works from the start: when the model looks something up, only what it looks up (search words or page address) goes to the search service (Exa). You can turn it off.
 
+When it starts, and once a day while it is open, the launcher asks technlov.com whether there is a new version. It sends only its version number; like any request on the internet, it comes with your internet address. It only tells you: it never downloads or installs a new version by itself, and you can turn the check off.
+
 ## Security
 
 Please report a security problem in private: [how to do that](SECURITY.md).
