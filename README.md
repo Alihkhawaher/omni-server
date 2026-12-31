@@ -16,29 +16,45 @@ The first release is coming soon. Until then, [its page on technlov.com](https:/
 
 ## What it does
 
-- **Chat** with a model on your PC, in a web page of its own
-- **Pictures:** makes and edits them
-- **Speech:** reads text aloud in English and Arabic, and turns speech into text
-- **Video:** makes short clips
-- **Translation**
-- **Other programs** can use it too, through an interface in the style of OpenAI's
+- **Chat** with a model on your PC, in a web page of its own. Your chats are still there after a restart, and a long chat goes on: its older part is summarized.
+- **Your files:** pictures, recordings, long texts and PDFs, also scanned ones and Arabic ones. In Chrome or Edge on the same PC, it can also read and change the files in a folder you choose, and you can undo the changes.
+- **Web search:** the model can search the web and read pages. It can also search the earlier part of the same chat, and split a task into smaller ones.
+- **Pictures:** makes and changes them
+- **Video:** makes short clips from words or from a picture, or a new clip that moves like one you attach. Each needs its own video model.
+- **Speech:** reads text aloud in English, Arabic and Gulf Arabic, and turns speech into text
+- **Translation** in 82 languages
+- **Other programs** can use it too, through interfaces in the style of OpenAI's and Anthropic's. We tried it with Claude Code and OpenCode.
 
 What works on your PC depends on its graphics card and memory.
 
 ## What it needs
 
-- Windows 10 or 11, 64-bit
-- An NVIDIA graphics card: GTX 10 series, GTX 16 series or RTX, with driver 551.61 or newer
-- Without such a card, small chat models can run on the processor. Pictures and video need the card.
+- Windows 10, 64-bit. We haven't tested it on Windows 11 yet.
+- For more than small models: an NVIDIA graphics card, GTX 10 series, GTX 16 series or RTX, with its usual driver, version 551.61 or newer
+- An internet connection: beside the models, about 570 MB of parts download by themselves, or 820 MB with Arabic.
 - Room on the drive for the models. They are not included: you choose them in the program, and it downloads them from their publishers.
 
 You don't have to install Python or CUDA.
+
+**Without such a card,** small chat models, translation, speech to text and reading aloud run on the processor. So does a small picture model, but slowly: about a minute for a picture.
+We tried this on one PC, with its cards hidden from the program.
+
+**With more than one card,** the main one is the card with the most memory. You can choose another.
+
+## Known limits
+
+- When the chat model fills your only card, a small picture model runs on the processor instead. Bigger picture models and video need the chat model stopped first. Otherwise they stop with an error after 2 minutes.
+- We haven't tried these in real use yet: opening the page from a second device, and installing the page as an app.
+- The Wan video model keeps a very dark start picture dark.
+- The MiniMax-H3 video model is switched off in this version: we have not tried our code for it with the real model yet.
+- Windows warns that the installer comes from an unknown publisher.
 
 ## Report or suggest
 
 1. Look through the [issues](https://github.com/Alihkhawaher/omni-server/issues?q=is%3Aissue) first. If yours is there, add what is different for you.
 2. If not, [report a problem](https://github.com/Alihkhawaher/omni-server/issues/new?template=problem.yml) or
    [suggest a feature](https://github.com/Alihkhawaher/omni-server/issues/new?template=feature.yml). You need a GitHub account. English and Arabic are both fine.
+   For a problem we need your version: in Omni Server, open Settings, then About.
 
 Everybody can read an issue. Please don't post chats, keys, passwords or private files.
 
@@ -46,8 +62,7 @@ No GitHub account, or something that isn't for everybody? [Write to Technlov](ht
 
 ## Your data
 
-Models, chats and files stay on your PC. Web search is on from the start and sends only the search, or the address of the page to read, to Exa.
-You can turn it off.
+Private: it is your own server. Your chats and files are never sent to us, and there are no analytics. Web search works from the start: when the model looks something up, only what it looks up (search words or page address) goes to the search service (Exa). You can turn it off.
 
 ## Security
 

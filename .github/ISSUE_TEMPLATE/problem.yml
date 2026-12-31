@@ -54,7 +54,7 @@ body:
     id: model
     attributes:
       label: Model, and how it runs
-      description: On the Home page, what stands beside "Model" and "How it runs".
+      description: In Omni Server, what stands beside "Model" and "How it runs".
   - type: textarea
     id: log
     attributes:
